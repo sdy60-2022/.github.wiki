@@ -1,1 +1,1 @@
-ΣΔΥ 60 2022 - Hellenic Open University
+ΣΔΥ60 2022 - Hellenic Open University
